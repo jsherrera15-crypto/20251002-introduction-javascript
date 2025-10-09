@@ -3,7 +3,16 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "exercises-01": "node exercises/01-exercises.js"
+    "01-exercise": "node exercises/01-exercise.js",
+    "02-exercise": "node exercises/02-exercise.js",
+    "03-exercise": "node exercises/03-exercise.js",
+    "04-exercise": "node exercises/04-exercise.js",
+    "05-exercise": "node exercises/05-exercise.js",
+    "06-exercise": "node exercises/06-exercise.js",
+    "07-exercise": "node exercises/07-exercise.js",
+    "08-exercise": "node exercises/08-exercise.js",
+    "09-exercise": "node exercises/09-exercise.js",
+    "10-exercise": "node exercises/10-exercise.js"
   },
   "repository": {
     "type": "git",
