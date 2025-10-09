@@ -12,7 +12,22 @@
     "07-exercise": "node exercises/07-exercise.js",
     "08-exercise": "node exercises/08-exercise.js",
     "09-exercise": "node exercises/09-exercise.js",
-    "10-exercise": "node exercises/10-exercise.js"
+    "10-exercise": "node exercises/10-exercise.js",
+    "11-exercise": "node exercises/11-exercise.js",
+    "12-exercise": "node exercises/12-exercise.js",
+    "13-exercise": "node exercises/13-exercise.js",
+    "14-exercise": "node exercises/14-exercise.js",
+    "15-exercise": "node exercises/15-exercise.js",
+    "16-exercise": "node exercises/16-exercise.js",
+    "17-exercise": "node exercises/17-exercise.js",
+    "18-exercise": "node exercises/18-exercise.js",
+    "19-exercise": "node exercises/19-exercise.js",
+    "20-exercise": "node exercises/20-exercise.js",
+    "21-exercise": "node exercises/21-exercise.js",
+    "22-exercise": "node exercises/22-exercise.js",
+    "23-exercise": "node exercises/23-exercise.js",
+    "24-exercise": "node exercises/24-exercise.js",
+    "25-exercise": "node exercises/25-exercise.js"
   },
   "repository": {
     "type": "git",
